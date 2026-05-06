@@ -1,0 +1,94 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ============================= */
+/* GLOBAL BASE STYLES (SAAS UI) */
+/* ============================= */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  @apply bg-gray-100 text-gray-800 antialiased transition-colors duration-300;
+}
+
+/* Dark mode base */
+.dark body {
+  @apply bg-gray-900 text-gray-100;
+}
+
+/* ============================= */
+/* LAYOUT COMPONENTS */
+/* ============================= */
+
+/* Card system */
+.card {
+  @apply bg-white border border-gray-200 rounded-xl shadow-sm p-6 transition-all duration-200;
+}
+
+.card:hover {
+  @apply shadow-md;
+}
+
+.dark .card {
+  @apply bg-gray-800 border-gray-700;
+}
+
+/* Sidebar */
+.sidebar {
+  @apply bg-white border-r border-gray-200;
+}
+
+.dark .sidebar {
+  @apply bg-gray-800 border-gray-700;
+}
+
+/* Topbar */
+.topbar {
+  @apply bg-white border-b border-gray-200;
+}
+
+.dark .topbar {
+  @apply bg-gray-800 border-gray-700;
+}
+
+/* ============================= */
+/* UI ELEMENTS */
+/* ============================= */
+
+/* Primary Button */
+.btn-primary {
+  @apply bg-blue-600 text-white px-4 py-2 rounded-lg text-sm font-medium transition hover:bg-blue-700;
+}
+
+/* Secondary Button */
+.btn-secondary {
+  @apply bg-gray-200 text-gray-800 px-4 py-2 rounded-lg text-sm font-medium transition hover:bg-gray-300;
+}
+
+.dark .btn-secondary {
+  @apply bg-gray-700 text-gray-100 hover:bg-gray-600;
+}
+
+/* Input */
+.input {
+  @apply border border-gray-300 rounded-lg px-3 py-2 text-sm focus:outline-none focus:ring-2 focus:ring-blue-500 transition;
+}
+
+.dark .input {
+  @apply bg-gray-800 border-gray-600 text-gray-100 focus:ring-blue-400;
+}
+
+/* ============================= */
+/* UTILITIES */
+/* ============================= */
+
+.hover-lift {
+  @apply transition transform hover:-translate-y-1 hover:shadow-md;
+}
+
+.fade-in {
+  @apply transition-opacity duration-300;
+}
